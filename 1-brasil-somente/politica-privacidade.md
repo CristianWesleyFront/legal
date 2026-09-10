@@ -4,8 +4,6 @@
 **Data de vigência:** 9 de setembro de 2026
 **Última atualização:** setembro de 2026
 
-> Esta versão foi elaborada para operação **exclusiva no Brasil**. Se você distribuir o aplicativo em outros países, use a versão apropriada (2-brasil-eua, 3-brasil-europa ou 4-brasil-eua-europa).
-
 ## 1. Identificação do Controlador
 
 Esta Política descreve como Cristian Wesley Correia de Oliveira ("Desenvolvedor", "nós"), pessoa física, trata dados pessoais dos usuários ("você", "Usuário") dos aplicativos móveis por ele publicados na Google Play e, futuramente, na Apple App Store (cada um, "Aplicativo").

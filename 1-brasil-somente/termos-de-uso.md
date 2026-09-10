@@ -3,8 +3,6 @@
 **Versão:** 1.1
 **Data de vigência:** 9 de setembro de 2026
 
-> Versão para operação **exclusiva no Brasil**.
-
 ## 1. Aceitação
 
 Ao instalar, acessar ou usar o Aplicativo publicado por Cristian Wesley Correia de Oliveira ("Desenvolvedor", "nos"), você ("Usuário", "você") declara ter lido, entendido e aceitado integralmente estes Termos de Uso ("Termos") e a Política de Privacidade. Se não concordar, desinstale o Aplicativo e cesse seu uso.
