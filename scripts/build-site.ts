@@ -8,9 +8,9 @@ const src = join(root, "1-brasil-somente");
 const out = join(root, "_site");
 
 const pages = [
-  ["politica-privacidade.md", "politica-privacidade", "Politica de Privacidade"],
+  ["politica-privacidade.md", "politica-privacidade", "Política de Privacidade"],
   ["termos-de-uso.md", "termos-de-uso", "Termos de Uso"],
-  ["historico.md", "historico", "Historico"],
+  ["historico.md", "historico", "Histórico"],
 ] as const;
 
 function repoBasePath(): string {
@@ -46,18 +46,18 @@ function pageShell(title: string, body: string, base: string, current: string): 
   <header class="site-header">
     <a class="brand" href="${base}/">Documentos legais</a>
     <nav>
-      <a href="${base}/politica-privacidade/"${navClass("politica-privacidade", current)}>Politica de Privacidade</a>
+      <a href="${base}/politica-privacidade/"${navClass("politica-privacidade", current)}>Política de Privacidade</a>
       <a href="${base}/termos-de-uso/"${navClass("termos-de-uso", current)}>Termos de Uso</a>
-      <a href="${base}/historico/"${navClass("historico", current)}>Historico</a>
+      <a href="${base}/historico/"${navClass("historico", current)}>Histórico</a>
     </nav>
   </header>
   <main class="doc">
     ${body}
   </main>
   <footer class="site-footer">
-    <p>Cristian Wesley Correia de Oliveira — pessoa fisica, desenvolvedor autonomo.</p>
+    <p>Cristian Wesley Correia de Oliveira — pessoa física, desenvolvedor autônomo.</p>
     <p>Contato: <a href="mailto:suportccapps@gmail.com">suportccapps@gmail.com</a></p>
-    <p>Operacao exclusiva no Brasil. Este site nao publica CPF, telefone nem endereco de rua.</p>
+    <p>Operação exclusiva no Brasil. Este site não publica CPF, telefone nem endereço de rua.</p>
   </footer>
 </body>
 </html>
@@ -67,11 +67,11 @@ function pageShell(title: string, body: string, base: string, current: string): 
 function indexHtml(base: string): string {
   const body = `
     <h1>Documentos legais</h1>
-    <p>Politica de Privacidade e Termos de Uso dos aplicativos publicados na Google Play por Cristian Wesley Correia de Oliveira. Versao para operacao exclusiva no Brasil.</p>
+    <p>Política de Privacidade e Termos de Uso dos aplicativos publicados na Google Play por Cristian Wesley Correia de Oliveira. Versão para operação exclusiva no Brasil.</p>
     <ul class="cards">
-      <li><a href="${base}/politica-privacidade/"><strong>Politica de Privacidade</strong><span>Quais dados existem, bases legais LGPD e como exercer seus direitos.</span></a></li>
-      <li><a href="${base}/termos-de-uso/"><strong>Termos de Uso</strong><span>Licenca, assinaturas, premium vitalicio e direito de arrependimento.</span></a></li>
-      <li><a href="${base}/historico/"><strong>Historico</strong><span>O que mudou em cada versao publicada.</span></a></li>
+      <li><a href="${base}/politica-privacidade/"><strong>Política de Privacidade</strong><span>Quais dados existem, bases legais LGPD e como exercer seus direitos.</span></a></li>
+      <li><a href="${base}/termos-de-uso/"><strong>Termos de Uso</strong><span>Licença, assinaturas, premium vitalício e direito de arrependimento.</span></a></li>
+      <li><a href="${base}/historico/"><strong>Histórico</strong><span>O que mudou em cada versão publicada.</span></a></li>
     </ul>
   `;
   return pageShell("Documentos legais", body, base, "index");

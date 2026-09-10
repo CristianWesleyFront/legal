@@ -63,7 +63,7 @@ Lancamento global sem estabilizar regionalmente aumenta risco de erros. Ordem re
 1. **Endereco de rua na politica: nao obrigatorio na v1.** LGPD pede identificacao do controlador + contato (nome completo + e-mail). Conta pessoal na Play nao aceita PO Box; o endereco que a loja mostra, se houver IAP, vem do perfil de pagamentos — nao deste documento. Nao contratar caixa postal so por causa desta v1.
 2. **Hospedar os documentos em URL publica estavel**. Nao use Google Docs (Apple rejeita, Google pode revogar). Este repo publica a v1 (Brasil) via GitHub Pages + Actions.
 3. **E-mail de contato padronizado:** `suportccapps@gmail.com` (nao usar a grafia antiga `suportccaps@gmail.com`).
-4. **Preencher placeholders** nos arquivos: `[DATA DE PUBLICACAO]` / `[DATA]`.
+4. **Datas da v1 (9 de setembro de 2026):** vigência 9 de setembro de 2026; última atualização da política: setembro de 2026. Pastas 2–5 ainda têm placeholder.
 5. **Publicar nova versao do app** com links atualizados na tela Sobre.
 6. **Atualizar Data Safety form** da Play Store para coerencia com politica publicada.
 7. **Revisao juridica** antes de lancar (BR, e advogado da regiao adicional para versoes 2, 3, 4, 5).

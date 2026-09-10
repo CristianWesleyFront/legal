@@ -1,29 +1,35 @@
-# Historico de versoes
+# Histórico de versões
 
-Documentos publicos da operacao exclusiva no Brasil (versao 1).
+Documentos publicos da operação exclusiva no Brasil (versão 1).
 
 ## 2.0 (agosto/2026)
 
-Revisao completa da politica original:
+Revisao completa da política original:
 
-- Correcao de declaracoes que nao batiam com o que os apps realmente fazem
+- Correcao de declaracoes que não batiam com o que os apps realmente fazem
 - Bases legais LGPD, direitos do titular, sub-processadores (Firebase, AdMob, RevenueCat)
-- Transferencia internacional e prazos de retencao
+- Transferência internacional e prazos de retenção
 - Regras de menores
-- Termos de Uso / EULA (nao existiam antes)
-- Assinatura auto-renovavel, premium vitalicio com definicao juridica
+- Termos de Uso / EULA (não existiam antes)
+- Assinatura auto-renovável, premium vitalício com definição juridica
 - Direito de arrependimento (CDC art. 49)
-- Foro em Fortaleza/CE, com opcao do consumidor pelo foro do domicilio
+- Foro em Fortaleza/CE, com opção do consumidor pelo foro do domicílio
 
 ## 2.0.1 (setembro/2026)
 
-- Removido endereco postal da politica publica da v1
+- Removido endereço postal da política publica da v1
 - Contato padronizado em `suportccapps@gmail.com`
-- Publicacao prevista via GitHub Pages
+- Publicação via GitHub Pages
 
 ## 2.1 (setembro/2026)
 
 - Backup opcional no Google Drive (Orçamento Fácil e Recibo Pagamento Fácil; outros apps do Desenvolvedor podem adotar o mesmo recurso)
-- Escopo `drive.file`, arquivos na conta do usuario, sem backend do Desenvolvedor
+- Escopo `drive.file`, arquivos na conta do usuário, sem backend do Desenvolvedor
 - Base legal: consentimento ao conectar a conta Google
-- Termos de Uso atualizados para a mesma funcionalidade (versao 1.1)
+- Termos de Uso atualizados para a mesma funcionalidade (versão 1.1)
+
+
+## Publicação (9 de setembro de 2026)
+
+- Política 2.1 e Termos 1.1 publicados em https://cristianwesleyfront.github.io/legal/
+- Data de vigência: 9 de setembro de 2026. Última atualização da política: setembro de 2026.
