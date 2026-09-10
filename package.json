@@ -1,0 +1,11 @@
+{
+  "name": "legal-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun scripts/build-site.ts"
+  },
+  "devDependencies": {
+    "marked": "^16.3.0"
+  }
+}
